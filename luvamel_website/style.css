@@ -1,0 +1,14 @@
+body { margin:0; background:#fffdfb; color:#3b3445; font-family:"Times New Roman",Times,serif; font-size:1.25rem; text-align:center; }
+#hero { position:relative; height:100vh; height:100svh; overflow:hidden; background:linear-gradient(#fde8ec,#fdf0dc,#fbf7d6,#e5f4e2,#e0eef9,#ede5f6); }
+#toy { display:block; width:100%; height:100%; }
+.hint { position:absolute; bottom:.5rem; width:100%; margin:0; pointer-events:none; }
+.hint a { pointer-events:auto; }
+#tilt { position:absolute; top:1rem; right:1rem; font:inherit; font-size:1rem; }
+.hidden { position:absolute; left:-9999px; }
+main { max-width:40rem; margin:auto; padding:3rem 1rem; }
+h2 { font-weight:normal; }
+#video { aspect-ratio:16/9; display:grid; place-items:center; background:#ede5f6; }
+#video iframe { width:100%; height:100%; border:0; }
+a { color:inherit; text-decoration-thickness:3px; text-decoration-color:#d8c8ea; }
+#spotify { text-decoration-color:#a8dba6; }
+#shop { text-decoration-color:#f6a9b3; }
