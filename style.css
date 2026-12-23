@@ -14,8 +14,13 @@ a { color:inherit; text-decoration-thickness:3px; text-decoration-color:#d8c8ea;
 #shop { text-decoration-color:#f6a9b3; }
 :root { color-scheme: dark; }
 body { background:#1d1a23; color:#eee8f4; }
-#hero { background:linear-gradient(#32222b,#33281f,#302e1f,#1f2e24,#1f2a37,#2a2337); }
+#hero { background:linear-gradient(#132646,#431b3f); }
 #video { background:#2a2337; }
 a { text-decoration-color:#8f7bab; }
 #spotify { text-decoration-color:#6fa872; }
 #shop { text-decoration-color:#b96b78; }
+
+/* 
+    optional pastel background: 
+    #hero { background:linear-gradient(#a6d3ff,#f9dbff); color:#3b3445; } 
+*/
