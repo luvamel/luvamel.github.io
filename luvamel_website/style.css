@@ -12,3 +12,10 @@ h2 { font-weight:normal; }
 a { color:inherit; text-decoration-thickness:3px; text-decoration-color:#d8c8ea; }
 #spotify { text-decoration-color:#a8dba6; }
 #shop { text-decoration-color:#f6a9b3; }
+:root { color-scheme: dark; }
+body { background:#1d1a23; color:#eee8f4; }
+#hero { background:linear-gradient(#32222b,#33281f,#302e1f,#1f2e24,#1f2a37,#2a2337); }
+#video { background:#2a2337; }
+a { text-decoration-color:#8f7bab; }
+#spotify { text-decoration-color:#6fa872; }
+#shop { text-decoration-color:#b96b78; }
